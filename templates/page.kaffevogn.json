@@ -7,19 +7,10 @@
  * made to this file may be overwritten.
  * ------------------------------------------------------------
  */
-/*
- * Café Costa – opbygget af costa-sektioner. Rediger i Theme Editor.
- */
 {
   "sections": {
     "hero": {
       "type": "costa-hero",
-      "settings": {
-        "image": "shopify://shop_images/costa-hero.jpg",
-        "height": "small",
-        "show_logo": false,
-        "logo_width": 180
-      },
       "blocks": {
         "heading_159": {
           "type": "heading",
@@ -31,16 +22,17 @@
       },
       "block_order": [
         "heading_159"
-      ]
+      ],
+      "settings": {
+        "image": "shopify://shop_images/costa-hero.jpg",
+        "height": "small",
+        "show_logo": false,
+        "logo_width": 180,
+        "anchor": ""
+      }
     },
     "video": {
       "type": "costa-video",
-      "settings": {
-        "video_url": "https://gostmediaserviceprod.blob.core.windows.net/asset-2ea7d0fb-7139-4792-a208-a67718140b13/kaffevogn_video_960x540_1500k.mp4",
-        "autoplay": true,
-        "layout": "side",
-        "color": "bg"
-      },
       "blocks": {
         "heading_160": {
           "type": "heading",
@@ -59,11 +51,16 @@
       "block_order": [
         "heading_160",
         "text_161"
-      ]
+      ],
+      "settings": {
+        "video_url": "https://gostmediaserviceprod.blob.core.windows.net/asset-2ea7d0fb-7139-4792-a208-a67718140b13/kaffevogn_video_960x540_1500k.mp4",
+        "autoplay": true,
+        "layout": "side",
+        "color": "bg"
+      }
     },
     "book": {
       "type": "apps",
-      "disabled": true,
       "blocks": {
         "kaffevogn_1": {
           "type": "shopify://apps/cafe-costa-erhverv/blocks/kaffevogn/01a1c1c2-dbcc-76e9-9caa-49b27559a2b8",
@@ -86,17 +83,6 @@
     },
     "bestil": {
       "type": "costa-contact",
-      "disabled": true,
-      "settings": {
-        "heading": "Bestil en kaffevogn til dit næste arrangement",
-        "show_info": false,
-        "show_hours": false,
-        "show_form": true,
-        "form_name": "Kaffevogn",
-        "submit_label": "Send",
-        "color": "surface",
-        "anchor": "bestil"
-      },
       "blocks": {
         "text_162": {
           "type": "text",
@@ -187,16 +173,23 @@
         "field_168",
         "field_169",
         "field_170"
-      ]
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Bestil en kaffevogn til dit næste arrangement",
+        "show_info": false,
+        "show_hours": false,
+        "show_form": true,
+        "form_heading": "",
+        "form_name": "Kaffevogn",
+        "submit_label": "Send",
+        "success_message": "Tak for din besked. Vi vender tilbage hurtigst muligt.",
+        "color": "surface",
+        "anchor": "bestil"
+      }
     },
     "kaffevogn_billeder": {
       "type": "costa-gallery",
-      "settings": {
-        "style": "photos",
-        "columns": 4,
-        "tight": false,
-        "color": "bg"
-      },
       "blocks": {
         "image_171": {
           "type": "image",
@@ -236,15 +229,19 @@
         "image_172",
         "image_173",
         "image_174"
-      ]
+      ],
+      "settings": {
+        "heading": "",
+        "style": "photos",
+        "speed": 40,
+        "columns": 4,
+        "tight": false,
+        "color": "bg",
+        "anchor": ""
+      }
     },
     "social": {
       "type": "costa-social",
-      "settings": {
-        "heading": "Følg Café Costa Kalundborg på de sociale medier",
-        "background": "shopify://shop_images/costa-social-bg.png",
-        "color": "surface"
-      },
       "blocks": {
         "link_175": {
           "type": "link",
@@ -264,16 +261,16 @@
       "block_order": [
         "link_175",
         "link_176"
-      ]
+      ],
+      "settings": {
+        "heading": "Følg Café Costa Kalundborg på de sociale medier",
+        "text": "",
+        "background": "shopify://shop_images/costa-social-bg.png",
+        "color": "surface"
+      }
     },
     "galleri": {
       "type": "costa-gallery",
-      "settings": {
-        "style": "photos",
-        "columns": 3,
-        "tight": true,
-        "color": "bg"
-      },
       "blocks": {
         "image_177": {
           "type": "image",
@@ -331,7 +328,16 @@
         "image_180",
         "image_181",
         "image_182"
-      ]
+      ],
+      "settings": {
+        "heading": "",
+        "style": "photos",
+        "speed": 40,
+        "columns": 3,
+        "tight": true,
+        "color": "bg",
+        "anchor": ""
+      }
     }
   },
   "order": [
